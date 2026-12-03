@@ -7,8 +7,6 @@
 
 Nimbus is a headless Bun gateway that maintains a private, local SQLite index of your data across about 95 cloud services via first-party [MCP](https://modelcontextprotocol.io) connectors, gates every destructive action behind a structural human-in-the-loop (HITL) consent gate, and executes multi-step agentic workflows on your behalf. Local-first, HITL-gated, MCP-native, AGPL-3.0.
 
-Contributions welcome — see [CONTRIBUTING.md](./CONTRIBUTING.md).
-
 ## Contents
 
 - [Official](#official)
@@ -48,18 +46,11 @@ Nimbus ships **about 95 first-party MCP connectors** (in [nimbus-mcp-servers](ht
 - **Comms & docs** — Slack, Teams, Discord, Notion, Confluence, Linear, Jira, Obsidian.
 - **Productivity, CRM & more** — Google Workspace, Microsoft 365, Zoom, HubSpot, Salesforce, Stripe, and others.
 
-> Want a connector that doesn't exist yet? Scaffold one with [create-nimbus-connector](https://github.com/nimbus-agent/create-nimbus-connector) and list it here.
-
-*Community connectors:*
-
-- *Your connector here — open a PR!*
-
 ## Recipes
 
 Shareable, signed, LLM-free declarative tool-call workflows (`.nimbus-recipe.yaml`), verifiable with `nimbus verify-share --replay`.
 
-- Create one with `nimbus share create <session-id> --as-recipe`. A public gallery is not planned (the `nimbus-recipes` scaffold was retired on 2026-11-12), so this list is where recipes are collected.
-- *Your recipe here — open a PR!*
+- Create one with `nimbus share create <session-id> --as-recipe`. A public gallery is not planned (the `nimbus-recipes` scaffold was retired on 2026-11-12).
 
 ## Extensions & Registry
 
@@ -70,20 +61,18 @@ Shareable, signed, LLM-free declarative tool-call workflows (`.nimbus-recipe.yam
 
 ## Companion Tools
 
-- *Built something on top of Nimbus? Open a PR to list it.*
 - Retired on 2026-11-12, never built: `nimbus-raycast`, `nimbus-statuspage` and `nimbus-postmortem`. The [roadmap's client surfaces](https://github.com/nimbus-agent/Nimbus/blob/main/docs/roadmap.md#client-surfaces) say where each one's work went.
 
 ## Guides & Docs
 
 - [Architecture](https://github.com/nimbus-agent/Nimbus/blob/main/docs/architecture.md) — Subsystem design, IPC catalogue, schema reference.
 - [Security invariants](https://github.com/nimbus-agent/Nimbus/blob/main/docs/SECURITY-INVARIANTS.md) — The structural defenses, each with a production wiring site and an enforcement test.
-- [Security model & disclosure](https://github.com/nimbus-agent/nimbus-security) — How to report a vulnerability.
+- [Security model & disclosure](https://github.com/nimbus-agent/Nimbus/blob/main/docs/SECURITY.md) — How to report a vulnerability.
 - [CLI reference](https://github.com/nimbus-agent/Nimbus/blob/main/docs/cli-reference.md) — Full subcommand reference.
-- [Benchmarks](https://github.com/nimbus-agent/nimbus-benchmarks) — Public performance trends for the gateway.
 
 ## Community
 
-- *Blog posts, talks, and tutorials — open a PR to add yours.*
+- [GitHub Discussions](https://github.com/nimbus-agent/Nimbus/discussions) on the Nimbus repository.
 
 ## License
 
