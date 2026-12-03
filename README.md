@@ -1,5 +1,8 @@
 # Awesome Nimbus [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+> [!IMPORTANT]
+> **Archived on 2026-12-03.** This list never received a community entry, so it is no longer maintained. The official repositories are listed on the [organization profile](https://github.com/nimbus-agent) and in [ECOSYSTEM.md](https://github.com/nimbus-agent/.github/blob/main/ECOSYSTEM.md).
+
 > A curated list of connectors, recipes, extensions, and resources for [**Nimbus**](https://github.com/nimbus-agent/Nimbus) — the local-first AI agent for DevOps and platform teams.
 
 Nimbus is a headless Bun gateway that maintains a private, local SQLite index of your data across about 95 cloud services via first-party [MCP](https://modelcontextprotocol.io) connectors, gates every destructive action behind a structural human-in-the-loop (HITL) consent gate, and executes multi-step agentic workflows on your behalf. Local-first, HITL-gated, MCP-native, AGPL-3.0.
